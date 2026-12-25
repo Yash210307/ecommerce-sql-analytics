@@ -1,75 +1,56 @@
-# E-commerce Sales & Customer Analytics (MySQL)
+# E-Commerce Sales & Customer Analytics using MySQL
 
-A beginner-friendly SQL portfolio project that models a small online store and answers practical business questions using MySQL.
+## Project Overview
+This project focuses on analysing e-commerce sales and customer behaviour using MySQL. It uses a relational database to generate business insights through SQL queries.
 
-## Project objectives
-- Design a relational database with primary and foreign keys.
-- Store customers, categories, products, orders, order items and payments.
-- Analyze revenue, customer spending, product sales, payment methods and stock.
-
-## Tech stack
-- MySQL 8.0+
+## Technologies Used
+- MySQL
 - MySQL Workbench
 - SQL
 
-## Database schema
-`customers` 1-to-many `orders`  
-`categories` 1-to-many `products`  
-`orders` 1-to-many `order_items`  
-`products` 1-to-many `order_items`  
-`orders` 1-to-1 `payments`
+## Database Tables
+- Customers
+- Categories
+- Products
+- Orders
+- Order Items
+- Payments
 
-## Repository files
-- `01_schema.sql` — creates the database and tables, constraints and indexes.
-- `02_sample_data.sql` — inserts sample customers, products and transactions.
-- `03_analysis_queries.sql` — 15 business analysis queries.
-- `04_run_all.sql` — combined script to create and populate the database.
+## Key Analysis
+1. Top 5 best-selling products
+2. Total revenue
+3. Monthly revenue analysis
+4. Top 5 highest-spending customers
+5. Revenue by product category
+6. Low-stock product identification
+7. Payment method analysis
+8. Average order value
+9. Customers without orders
+10. Revenue by city
 
-## How to run in MySQL Workbench
-1. Install MySQL Server 8.0+ and MySQL Workbench.
-2. Open MySQL Workbench and connect to your local MySQL server.
-3. Open `04_run_all.sql`.
-4. Click the lightning bolt (Execute) to run the complete script.
-5. Refresh the Schemas panel and expand `ecommerce_analytics`.
-6. Open `03_analysis_queries.sql` and execute individual queries to explore the results.
+## SQL Concepts Used
+- SELECT, WHERE
+- GROUP BY, ORDER BY
+- INNER JOIN, LEFT JOIN
+- Aggregate functions (SUM, AVG, COUNT)
+- Subqueries
+- DATE_FORMAT
 
-You can also run the three numbered SQL files in order: schema, sample data, analysis queries.
+## Project Structure
+- `01_schema.sql` – Database and table creation
+- `02_sample_data.sql` – Sample records
+- `03_analysis_queries.sql` – Business analysis queries
+- `04_run_all.sql` – Complete setup script
+- `screenshots/` – Query execution screenshots
 
-## SQL concepts demonstrated
-- CREATE DATABASE and CREATE TABLE
-- Primary keys and foreign keys
-- NOT NULL, UNIQUE, CHECK and ENUM constraints
-- INSERT, SELECT, WHERE and ORDER BY
-- INNER JOIN and LEFT JOIN
-- GROUP BY and HAVING
-- Aggregate functions: COUNT, SUM and AVG
-- CASE expressions
-- Date formatting and monthly grouping
-- Indexes
+## How to Run
+1. Install MySQL Server and MySQL Workbench.
+2. Open `04_run_all.sql` in MySQL Workbench.
+3. Execute the script.
+4. Open `03_analysis_queries.sql`.
+5. Run the analysis queries individually.
 
-## Business questions answered
-1. Which products sell the most?
-2. What is the monthly paid revenue?
-3. Which customers spend the most?
-4. Which categories generate the most revenue?
-5. Which products have low stock?
-6. Which payment methods are most used?
-7. What is the average paid order value?
-8. Which customers have never ordered?
+## Project Goal
+To practise SQL skills and understand how databases can be used to solve real-world business problems.
 
-## Important assumptions
-- The sample dataset is fictional and intended for learning.
-- Revenue queries use payments marked `Paid` and exclude cancelled orders.
-- The monthly revenue query groups by payment date.
-- The sample data is small and is not intended to represent a real company's performance.
-
-## Future improvements
-- Add product reviews and delivery tracking.
-- Create views for reusable reports.
-- Add stored procedures and triggers.
-- Connect the database to a Power BI dashboard or a React application.
-
-## Author
-Yash Vinchurkar
-
-Built as a SQL learning and portfolio project.
+*Note: This project uses fictional sample data.*
